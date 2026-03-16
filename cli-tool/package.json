@@ -1,0 +1,52 @@
+{
+  "name": "log-aggregator-cli",
+  "version": "1.0.0",
+  "description": "Command line tool for interacting with log aggregation service",
+  "main": "dist/index.js",
+  "bin": {
+    "log-cli": "./dist/index.js",
+    "log-aggregator": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build",
+    "link": "npm run build && npm link",
+    "query": "node dist/index.js query",
+    "service": "node dist/index.js service",
+    "level": "node dist/index.js level",
+    "recent": "node dist/index.js recent",
+    "services": "node dist/index.js services",
+    "count": "node dist/index.js count",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "logs",
+    "cli",
+    "aggregation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.7",
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "table": "^6.8.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.24",
+    "axios-mock-adapter": "^1.22.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

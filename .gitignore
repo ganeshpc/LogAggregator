@@ -1,0 +1,63 @@
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+target/
+dist/
+build/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Environment
+.env
+.env.local
+*.env
+
+# Test coverage
+coverage/
+*.coverage
+
+# Maven
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# TypeScript
+*.js.map
+*.d.ts.map
+
+# H2 Database files
+*.mv.db
+*.trace.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak

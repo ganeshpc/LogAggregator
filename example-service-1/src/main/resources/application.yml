@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: example-service-1
+
+server:
+  port: 9001
+
+# Logging configuration - writes to file for collector to read
+logging:
+  level:
+    com.example: DEBUG
+    root: INFO
+  file:
+    name: ../logs/example-service-1/application.log
+  pattern:
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+    console: "%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n"
